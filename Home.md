@@ -119,17 +119,34 @@
 
       1.เข้าไปยังเว็บไซต์ของ MongoDB Atlas เเละ Login ด้วย Google
 
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/4.6.PNG)
+
+
       2.ทำการกด Build a Database 
+
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/4.7.PNG)
+
 
       3.เลือกประเภทของ cloud database ตามที่เราต้องการ
 
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/4.8.PNG)
+
       4.ทำการเลือก Region
+
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/4.9.PNG)
 
       5.ทำการเลือก Cluster Tier
 
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/4.10.PNG)
+
       6.ตั้งชื่อ Cluster และกดปุ่ม Create Cluster
 
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/4.11.PNG)
+
       7.เสร็จสิ้นการสร้าง Database ด้วย MongoDB Atlas
+
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/4.12.PNG)
+
 
 
 
