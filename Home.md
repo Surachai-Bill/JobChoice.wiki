@@ -5,42 +5,53 @@
       > วิธีการสมัคร (Registration)
 
       1.กรอกอีเมลที่เราจะใช้ในการสมัคร
+
         ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/1.png)
+
       2.ตั้งรหัสผ่านบัญชีของเรา
-      
+
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/2.PNG)
+
       3.ตั้งชื่อบัญชีของเรา
-      
+
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/3.PNG)
+
       4.มีให้เลือกว่าเราจะรับข่าวสารการอัพเดท เเละสินค้าผ่านทาง
 อีเมลหรือไม่ ถ้าต้องการให้พิม ‘y’ ลงในช่องเเต่ถ้าไม่ให้พิม ‘n’ ลง
 ในช่อง
+
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/4.PNG)
 
       5.ทำการยืนยันอีเมล โดยตรงเราต้องทำพัซเซิลให้ผ่านเพื่อยืนยัน
 ว่าเราเป็นมนุษย์ เเล้วหลังจากนั้นจะมีเลขโค๊ดส่งไปยังอีเมลที่เรา
 ใช้สมัครเพื่อให้ใช้ในการยืนยันอีเมล
 
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/5.PNG)
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/5.1.PNG)
+
       6.เลือกคำตอบสำหรับตอบคำถาม 
 
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/6.PNG)
 
       7.เลือกฟีเจอร์ที่เราสนใจ
+
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/7.PNG)
  
       8.เลือกระดับของบัญชีที่เราใช้ 
 
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/8.PNG)
+
       9.เสร็จสิ้นการสมัคร
 
-    * Git 
-      > ดาวน์โหลดเเละติดตั้ง Git
-
-      1.เข้าเว็ปไซต์ Git เพื่อทำการดาวน์โหลด
-
-      2.กด Next เรื่อยๆ
-
-      3.เสร็จสิ้นการดาวน์โหลด Git
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/9.PNG)
 
 2. Cloud For App Deployment
     * Play Store
       > วิธีการเข้าใช้งาน Play store
 
       1.ลงชื่อเข้าใช้ผ่าน google โดยการใช้ email
+
+        
 
       2.เสร็จวิธีการเข้าใช้งาน Play store
 
