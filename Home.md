@@ -5,7 +5,7 @@
       > วิธีการสมัคร (Registration)
 
       1.กรอกอีเมลที่เราจะใช้ในการสมัคร
-
+        ![](https://github.com/sSurachai/JobChoice/blob/master/wiki_images/1.png)
       2.ตั้งรหัสผ่านบัญชีของเรา
       
       3.ตั้งชื่อบัญชีของเรา
